@@ -19,14 +19,14 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-11-29*
+*Last updated: 2026-11-30*
 
 ### Anthropic
 
 | Model | Model ID | Status | Deprecated | Shutdown | Replacement |
 |-------|----------|--------|------------|----------|-------------|
 | claude-haiku-4-5-20251001 |  | active | TBD | 🔴 2026-10-15 |  |
-| claude-sonnet-4-5-20250929 |  | deprecated | 2026-09-30 | 🟡 2026-11-30 | claude-sonnet-5-5 |
+| claude-sonnet-4-5-20250929 |  | deprecated | 2026-09-30 | 🔴 2026-11-30 | claude-sonnet-5-5 |
 | claude-opus-4-5-20251101 |  | deprecated | 2026-11-23 | 2027-01-22 | claude-opus-5-5 |
 | claude-opus-4-6 |  | active | TBD | 2027-02-05 |  |
 | claude-sonnet-4-6 |  | active | TBD | 2027-02-17 |  |
@@ -48,7 +48,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 | Model | Model ID | Status | Deprecated | Shutdown | Replacement |
 |-------|----------|--------|------------|----------|-------------|
-| claude-sonnet-4-5 (1) |  | active | TBD | 🟡 2026-11-30 | claude-sonnet-5-5 |
+| claude-sonnet-4-5 (1) |  | retired | TBD | 🔴 2026-11-30 | claude-sonnet-5-5 |
 | claude-opus-5-5-fast (2) |  | active | TBD | 2027-01-15 |  |
 | claude-opus-4-6 (1) |  | active | TBD | 2027-02-02 |  |
 | claude-sonnet-4-6 (1) |  | active | TBD | 2027-02-10 |  |
@@ -179,9 +179,9 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | o3-mini-2025-01-31, o3-mini |  | deprecated | TBD | 🔴 2026-10-23 | Apr 22, 2026 |
 | ft-o4-mini-2025-04-16 |  | deprecated | TBD | 🔴 2026-10-23 | Apr 22, 2026 |
 | o4-mini-2025-04-16, o4-mini |  | deprecated | TBD | 🔴 2026-10-23 | Apr 22, 2026 |
-| /v1/prompts and reusable prompt objects |  | deprecated | TBD | 🟡 2026-11-30 | Jun 3, 2026 |
-| Evals dashboard, API, and graders for eval workflows |  | deprecated | TBD | 🟡 2026-11-30 | Jun 3, 2026 |
-| Agent Builder |  | deprecated | TBD | 🟡 2026-11-30 | Jun 3, 2026 |
+| /v1/prompts and reusable prompt objects |  | deprecated | TBD | 🔴 2026-11-30 | Jun 3, 2026 |
+| Evals dashboard, API, and graders for eval workflows |  | deprecated | TBD | 🔴 2026-11-30 | Jun 3, 2026 |
+| Agent Builder |  | deprecated | TBD | 🔴 2026-11-30 | Jun 3, 2026 |
 | gpt-image-1-mini |  | deprecated | TBD | 🟡 2026-12-01 | Jun 2, 2026 |
 | gpt-image-1.5, gpt-image-1.5-2025-12-16 |  | deprecated | TBD | 🟡 2026-12-01 | Jun 2, 2026 |
 | chatgpt-image-latest |  | deprecated | TBD | 🟡 2026-12-01 | Jun 2, 2026 |
@@ -224,7 +224,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 | Model | Model ID | Status | Deprecated | Shutdown | Replacement |
 |-------|----------|--------|------------|----------|-------------|
-| Anthropic's Claude Sonnet 4.5 on Google Cloud | Anthropic's Claude Sonnet 4.5 on Google Cloud | deprecated | 2026-09-29 | 🟡 2026-11-30 |  |
+| Anthropic's Claude Sonnet 4.5 on Google Cloud | Anthropic's Claude Sonnet 4.5 on Google Cloud | retired | 2026-09-29 | 🔴 2026-11-30 |  |
 
 <!-- DEPRECATION_TABLE_END -->
 

@@ -3233,7 +3233,7 @@ SUMMARY:[Vertex AI] Model deprecation: Anthropic's Claude Sonnet 4.5 on Go
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 DESCRIPTION:Model: Anthropic's Claude Sonnet 4.5 on Google Cloud\nModel ID
- : Anthropic's Claude Sonnet 4.5 on Google Cloud\nStatus: deprecated
+ : Anthropic's Claude Sonnet 4.5 on Google Cloud\nStatus: retired
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Anthropic's Claude Sonnet 4.5 on Google Cloud shutdown in 7 da
@@ -4790,7 +4790,7 @@ SUMMARY:[Azure Foundry (Anthropic)] Model deprecation: claude-sonnet-4-5 (
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 DESCRIPTION:Model: claude-sonnet-4-5 (1)\nReplacement: claude-sonnet-5-5\n
- Status: active
+ Status: retired
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:claude-sonnet-4-5 (1) shutdown in 7 days

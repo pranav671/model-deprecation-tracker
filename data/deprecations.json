@@ -1,33 +1,6 @@
 [
   {
     "provider": "OpenAI",
-    "model_name": "gpt-image-1-mini",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-01",
-    "replacement": "Jun 2, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "gpt-image-1.5, gpt-image-1.5-2025-12-16",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-01",
-    "replacement": "Jun 2, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "chatgpt-image-latest",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-01",
-    "replacement": "Jun 2, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
     "model_name": "gpt-5, gpt-5-2025-08-07",
     "model_id": "",
     "deprecated_date": "",
@@ -307,33 +280,6 @@
   },
   {
     "provider": "OpenAI",
-    "model_name": "/v1/prompts and reusable prompt objects",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-11-30",
-    "replacement": "Jun 3, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "Evals dashboard, API, and graders for eval workflows",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-11-30",
-    "replacement": "Jun 3, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "Agent Builder",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-11-30",
-    "replacement": "Jun 3, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
     "model_name": "Self-serve fine-tuning job creation",
     "model_id": "",
     "deprecated_date": "",
@@ -357,6 +303,60 @@
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
     "replacement": "Aug 26, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "gpt-image-1-mini",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-01",
+    "replacement": "Jun 2, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "gpt-image-1.5, gpt-image-1.5-2025-12-16",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-01",
+    "replacement": "Jun 2, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "chatgpt-image-latest",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-01",
+    "replacement": "Jun 2, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "/v1/prompts and reusable prompt objects",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-11-30",
+    "replacement": "Jun 3, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-11-30",
+    "replacement": "Jun 3, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "Agent Builder",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-11-30",
+    "replacement": "Jun 3, 2026",
     "status": "deprecated"
   },
   {
@@ -1572,7 +1572,7 @@
     "deprecated_date": "2026-09-30",
     "shutdown_date": "2026-11-30",
     "replacement": "claude-sonnet-5-5",
-    "status": "deprecated"
+    "status": "retired"
   },
   {
     "provider": "Anthropic",

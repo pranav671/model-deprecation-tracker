@@ -19,14 +19,14 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
 
 ### Anthropic
 
 | Model | Model ID | Status | Deprecated | Shutdown | Replacement |
 |-------|----------|--------|------------|----------|-------------|
 | claude-haiku-4-5-20251001 |  | active | TBD | 🔴 2026-10-15 |  |
-| claude-sonnet-4-5-20250929 |  | deprecated | 2026-09-30 | 🔴 2026-11-30 | claude-sonnet-5-5 |
+| claude-sonnet-4-5-20250929 |  | retired | 2026-09-30 | 🔴 2026-11-30 | claude-sonnet-5-5 |
 | claude-opus-4-5-20251101 |  | deprecated | 2026-11-23 | 2027-01-22 | claude-opus-5-5 |
 | claude-opus-4-6 |  | active | TBD | 2027-02-05 |  |
 | claude-sonnet-4-6 |  | active | TBD | 2027-02-17 |  |
@@ -180,11 +180,11 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | ft-o4-mini-2025-04-16 |  | deprecated | TBD | 🔴 2026-10-23 | Apr 22, 2026 |
 | o4-mini-2025-04-16, o4-mini |  | deprecated | TBD | 🔴 2026-10-23 | Apr 22, 2026 |
 | /v1/prompts and reusable prompt objects |  | deprecated | TBD | 🔴 2026-11-30 | Jun 3, 2026 |
-| Evals dashboard, API, and graders for eval workflows |  | deprecated | TBD | 🔴 2026-11-30 | Jun 3, 2026 |
+| Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows |  | deprecated | TBD | 🔴 2026-11-30 | Jun 3, 2026 |
 | Agent Builder |  | deprecated | TBD | 🔴 2026-11-30 | Jun 3, 2026 |
-| gpt-image-1-mini |  | deprecated | TBD | 🟡 2026-12-01 | Jun 2, 2026 |
-| gpt-image-1.5, gpt-image-1.5-2025-12-16 |  | deprecated | TBD | 🟡 2026-12-01 | Jun 2, 2026 |
-| chatgpt-image-latest |  | deprecated | TBD | 🟡 2026-12-01 | Jun 2, 2026 |
+| gpt-image-1-mini |  | deprecated | TBD | 🔴 2026-12-01 | Jun 2, 2026 |
+| gpt-image-1.5, gpt-image-1.5-2025-12-16 |  | deprecated | TBD | 🔴 2026-12-01 | Jun 2, 2026 |
+| chatgpt-image-latest |  | deprecated | TBD | 🔴 2026-12-01 | Jun 2, 2026 |
 | gpt-5, gpt-5-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | Jun 11, 2026 |
 | gpt-5-mini, gpt-5-mini-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | Jun 11, 2026 |
 | gpt-5-nano, gpt-5-nano-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | Jun 11, 2026 |

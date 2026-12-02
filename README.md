@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-01*
+*Last updated: 2026-12-02*
 
 ### Anthropic
 
@@ -219,6 +219,8 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-5.3-codex |  | deprecated | TBD | 2027-04-01 | Oct 1, 2026 |
 | gpt-5.4-nano, gpt-5.4-nano-2026-03-17 |  | deprecated | TBD | 2027-04-01 | Oct 1, 2026 |
 | gpt-5.1, gpt-5.1-2025-11-13 |  | deprecated | TBD | 2027-04-01 | Oct 1, 2026 |
+| gpt-realtime-2 |  | deprecated | TBD | 2027-06-01 | Dec 1, 2026 |
+| gpt-live-1 |  | deprecated | TBD | 2027-06-01 | Dec 1, 2026 |
 
 ### Vertex AI
 

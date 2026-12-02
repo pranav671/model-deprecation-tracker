@@ -280,6 +280,24 @@
   },
   {
     "provider": "OpenAI",
+    "model_name": "gpt-realtime-2",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2027-06-01",
+    "replacement": "Dec 1, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "gpt-live-1",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2027-06-01",
+    "replacement": "Dec 1, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
     "model_name": "Self-serve fine-tuning job creation",
     "model_id": "",
     "deprecated_date": "",

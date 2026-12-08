@@ -2139,7 +2139,7 @@
     "deprecated_date": "",
     "shutdown_date": "2026-12-08",
     "replacement": "",
-    "status": "active"
+    "status": "retired"
   },
   {
     "provider": "Azure Foundry (OpenAI)",

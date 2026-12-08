@@ -4164,7 +4164,7 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-chat-latest (2026-
  05-28)
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DESCRIPTION:Model: gpt-chat-latest (2026-05-28)\nStatus: active
+DESCRIPTION:Model: gpt-chat-latest (2026-05-28)\nStatus: retired
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-chat-latest (2026-05-28) shutdown in 7 days

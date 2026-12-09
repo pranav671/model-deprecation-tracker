@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-08*
+*Last updated: 2026-12-09*
 
 ### Anthropic
 
@@ -226,7 +226,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 | Model | Model ID | Status | Deprecated | Shutdown | Replacement |
 |-------|----------|--------|------------|----------|-------------|
-| Anthropic's Claude Sonnet 4.5 on Google Cloud | Anthropic's Claude Sonnet 4.5 on Google Cloud | retired | 2026-09-29 | 🔴 2026-11-30 |  |
+| Claude Sonnet 4.5 on Google Cloud | Claude Sonnet 4.5 on Google Cloud | retired | 2026-09-29 | 🔴 2026-12-08 |  |
 
 <!-- DEPRECATION_TABLE_END -->
 

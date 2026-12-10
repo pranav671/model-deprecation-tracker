@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-10*
 
 ### Anthropic
 
@@ -83,23 +83,23 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | o3-pro (2025-06-10) |  | retired | TBD | 🔴 2026-11-19 | gpt-5.6-sol |
 | o4-mini (2025-04-16) |  | retired | TBD | 🔴 2026-11-19 | gpt-5.6-terra |
 | gpt-chat-latest (2026-05-28) |  | retired | TBD | 🔴 2026-12-08 |  |
-| tts (001) |  | active | TBD | 🟡 2026-12-15 |  |
-| tts-hd (001) |  | active | TBD | 🟡 2026-12-15 |  |
-| whisper (001) |  | active | TBD | 🟡 2026-12-15 |  |
 | gpt-chat-latest (2026-08-06) |  | active | TBD | 2027-01-12 |  |
 | gpt-4o (2024-05-13) |  | deprecated | TBD | 2027-01-14 | gpt-5.1 (2025-11-13) |
-| gpt-4o-mini-transcribe (2025-03-20) |  | active | TBD | 2027-01-20 |  |
-| gpt-4o-mini-tts (2025-03-20) |  | active | TBD | 2027-01-20 |  |
+| gpt-4o-mini-transcribe (2025-03-20) |  | active | TBD | 2027-01-20 | gpt-live-transcribe, gpt-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 |
+| gpt-4o-mini-tts (2025-03-20) |  | active | TBD | 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
 | gpt-realtime-2 (2026-05-06) |  | active | TBD | 2027-01-20 | gpt-realtime-2.1 |
+| tts (001) |  | active | TBD | 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
+| tts-hd (001) |  | active | TBD | 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
 | gpt-chat-latest (2026-10-07) |  | active | TBD | 2027-02-02 |  |
 | gpt-5 (2025-08-07) |  | active | TBD | 2027-02-09 |  |
 | gpt-5-nano (2025-08-07) |  | active | TBD | 2027-02-09 |  |
-| gpt-4o-transcribe (2025-03-20) |  | active | TBD | 2027-02-26 |  |
-| gpt-audio (2025-08-28) |  | active | TBD | 2027-03-02 |  |
-| gpt-realtime (2025-08-28) |  | active | TBD | 2027-03-02 |  |
+| gpt-4o-transcribe (2025-03-20) |  | active | TBD | 2027-02-26 | gpt-transcribe, gpt-live-transcribe, Azure LLM Speech, MAI-Transcribe-2.5 |
+| whisper (001) |  | active | TBD | 2027-02-26 | Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 Translation: gpt-realtime-translate or Azure LLM Speech |
+| gpt-audio (2025-08-28) |  | active | TBD | 2027-03-02 | gpt-audio-1.5 |
+| gpt-realtime (2025-08-28) |  | active | TBD | 2027-03-02 | gpt-realtime-2.1 |
 | gpt-5-codex (2025-09-15) |  | active | TBD | 2027-03-17 |  |
-| gpt-audio-mini (2025-10-06) |  | active | TBD | 2027-04-06 |  |
-| gpt-realtime-mini (2025-10-06) |  | active | TBD | 2027-04-06 |  |
+| gpt-audio-mini (2025-10-06) |  | active | TBD | 2027-04-06 | gpt-audio-1.5 |
+| gpt-realtime-mini (2025-10-06) |  | active | TBD | 2027-04-06 | gpt-realtime-2.1-mini |
 | gpt-5-pro (2025-10-06) |  | active | TBD | 2027-04-07 |  |
 | gpt-image-1-mini (2025-10-06) |  | active | TBD | 2027-04-07 |  |
 | gpt-4.1 (2025-04-14) |  | deprecated | TBD | 2027-04-14 |  |
@@ -108,15 +108,15 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-4o (2024-08-06) |  | deprecated | TBD | 2027-04-14 | gpt-5.1 |
 | gpt-4o (2024-11-20) |  | deprecated | TBD | 2027-04-14 | gpt-5.1 |
 | gpt-4o-mini (2024-07-18) |  | deprecated | TBD | 2027-04-14 |  |
-| gpt-4o-transcribe-diarize (2025-10-15) |  | active | TBD | 2027-04-15 |  |
+| gpt-4o-transcribe-diarize (2025-10-15) |  | active | TBD | 2027-04-15 | Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 (with diarization enabled) |
 | gpt-5.1-codex (2025-11-13) |  | active | TBD | 2027-05-15 |  |
 | gpt-5.1-codex-mini (2025-11-13) |  | active | TBD | 2027-05-15 |  |
 | gpt-5.1-codex-max (2025-12-04) |  | active | TBD | 2027-05-18 |  |
 | gpt-5.2 (2025-12-11) |  | active | TBD | 2027-06-08 |  |
-| gpt-4o-mini-transcribe (2025-12-15) |  | active | TBD | 2027-06-15 |  |
-| gpt-4o-mini-tts (2025-12-15) |  | active | TBD | 2027-06-15 |  |
-| gpt-audio-mini (2025-12-15) |  | active | TBD | 2027-06-15 |  |
-| gpt-realtime-mini (2025-12-15) |  | active | TBD | 2027-06-15 |  |
+| gpt-4o-mini-transcribe (2025-12-15) |  | active | TBD | 2027-06-15 | gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 |
+| gpt-4o-mini-tts (2025-12-15) |  | active | TBD | 2027-06-15 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
+| gpt-audio-mini (2025-12-15) |  | active | TBD | 2027-06-15 | gpt-audio-1.5 |
+| gpt-realtime-mini (2025-12-15) |  | active | TBD | 2027-06-15 | gpt-realtime-2.1-mini |
 | gpt-image-1.5 (2025-12-16) |  | active | TBD | 2027-06-16 |  |
 | gpt-5-mini (2025-08-07) |  | active | TBD | 2027-07-13 |  |
 | gpt-5.1 (2025-11-13) |  | active | TBD | 2027-07-13 |  |
@@ -125,12 +125,12 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-realtime-2.1-mini (2026-07-07) |  | active | TBD | 2027-07-31 |  |
 | gpt-5.3-codex (2026-02-24) |  | active | TBD | 2027-08-24 |  |
 | gpt-audio-1.5 (2026-02-23) |  | active | TBD | 2027-08-24 |  |
-| gpt-realtime-1.5 (2026-02-23) |  | active | TBD | 2027-08-24 |  |
+| gpt-realtime-1.5 (2026-02-23) |  | active | TBD | 2027-08-24 | gpt-realtime-2.1 |
 | gpt-5.4 (2026-03-05) |  | active | TBD | 2027-09-02 |  |
 | gpt-5.4-pro (2026-03-05) |  | active | TBD | 2027-09-07 |  |
 | gpt-image-2.5-flare (2026-09-09) |  | active | TBD | 2027-09-09 |  |
 | gpt-image-2.5-sunburst (2026-09-09) |  | active | TBD | 2027-09-09 |  |
-| gpt-live-1 (2026-09-10) |  | active | TBD | 2027-09-10 |  |
+| gpt-live-1 (2026-09-10) |  | active | TBD | 2027-09-10 | gpt-live-1.1 |
 | gpt-5.4-mini (2026-03-17) |  | active | TBD | 2027-09-21 |  |
 | gpt-5.4-nano (2026-03-17) |  | active | TBD | 2027-09-21 |  |
 | gpt-image-2 (2026-04-21) |  | active | TBD | 2027-10-21 |  |

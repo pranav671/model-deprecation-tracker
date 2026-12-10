@@ -1814,7 +1814,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "",
+    "replacement": "gpt-live-transcribe, gpt-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5",
     "status": "active"
   },
   {
@@ -1823,7 +1823,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-06-15",
-    "replacement": "",
+    "replacement": "gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5",
     "status": "active"
   },
   {
@@ -1832,7 +1832,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "",
+    "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash",
     "status": "active"
   },
   {
@@ -1841,7 +1841,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-06-15",
-    "replacement": "",
+    "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash",
     "status": "active"
   },
   {
@@ -1850,7 +1850,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
-    "replacement": "",
+    "replacement": "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech, MAI-Transcribe-2.5",
     "status": "active"
   },
   {
@@ -1859,7 +1859,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-15",
-    "replacement": "",
+    "replacement": "Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 (with diarization enabled)",
     "status": "active"
   },
   {
@@ -2093,7 +2093,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-03-02",
-    "replacement": "",
+    "replacement": "gpt-audio-1.5",
     "status": "active"
   },
   {
@@ -2111,7 +2111,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-06",
-    "replacement": "",
+    "replacement": "gpt-audio-1.5",
     "status": "active"
   },
   {
@@ -2120,7 +2120,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-06-15",
-    "replacement": "",
+    "replacement": "gpt-audio-1.5",
     "status": "active"
   },
   {
@@ -2228,7 +2228,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-09-10",
-    "replacement": "",
+    "replacement": "gpt-live-1.1",
     "status": "active"
   },
   {
@@ -2246,7 +2246,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-03-02",
-    "replacement": "",
+    "replacement": "gpt-realtime-2.1",
     "status": "active"
   },
   {
@@ -2255,7 +2255,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-08-24",
-    "replacement": "",
+    "replacement": "gpt-realtime-2.1",
     "status": "active"
   },
   {
@@ -2291,7 +2291,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-06",
-    "replacement": "",
+    "replacement": "gpt-realtime-2.1-mini",
     "status": "active"
   },
   {
@@ -2300,7 +2300,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-06-15",
-    "replacement": "",
+    "replacement": "gpt-realtime-2.1-mini",
     "status": "active"
   },
   {
@@ -2434,8 +2434,8 @@
     "model_name": "tts (001)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2026-12-15",
-    "replacement": "",
+    "shutdown_date": "2027-01-20",
+    "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash",
     "status": "active"
   },
   {
@@ -2443,8 +2443,8 @@
     "model_name": "tts-hd (001)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2026-12-15",
-    "replacement": "",
+    "shutdown_date": "2027-01-20",
+    "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash",
     "status": "active"
   },
   {
@@ -2452,8 +2452,8 @@
     "model_name": "whisper (001)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2026-12-15",
-    "replacement": "",
+    "shutdown_date": "2027-02-26",
+    "replacement": "Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 Translation: gpt-realtime-translate or Azure LLM Speech",
     "status": "active"
   },
   {

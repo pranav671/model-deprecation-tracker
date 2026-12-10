@@ -3557,7 +3557,9 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-4o-mini-transcribe
   (2025-03-20)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DESCRIPTION:Model: gpt-4o-mini-transcribe (2025-03-20)\nStatus: active
+DESCRIPTION:Model: gpt-4o-mini-transcribe (2025-03-20)\nReplacement: gpt-l
+ ive-transcribe\, gpt-transcribe\, Azure Transcribe\, Azure LLM Speech\, MA
+ I-Transcribe-2.5\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-4o-mini-transcribe (2025-03-20) shutdown in 7 days
@@ -3574,7 +3576,9 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-4o-mini-transcribe
   (2025-12-15)
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-DESCRIPTION:Model: gpt-4o-mini-transcribe (2025-12-15)\nStatus: active
+DESCRIPTION:Model: gpt-4o-mini-transcribe (2025-12-15)\nReplacement: gpt-t
+ ranscribe\, gpt-live-transcribe\, Azure Transcribe\, Azure LLM Speech\, MA
+ I-Transcribe-2.5\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-4o-mini-transcribe (2025-12-15) shutdown in 7 days
@@ -3591,7 +3595,9 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-4o-mini-tts (2025-
  03-20)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DESCRIPTION:Model: gpt-4o-mini-tts (2025-03-20)\nStatus: active
+DESCRIPTION:Model: gpt-4o-mini-tts (2025-03-20)\nReplacement: Azure Text t
+ o speech\, Azure Speech DragonHD\, Azure Speech DragonHDOmni\, MAI-Voice-2
+ .1\, MAI-Voice-2.1-Flash\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-4o-mini-tts (2025-03-20) shutdown in 7 days
@@ -3608,7 +3614,9 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-4o-mini-tts (2025-
  12-15)
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-DESCRIPTION:Model: gpt-4o-mini-tts (2025-12-15)\nStatus: active
+DESCRIPTION:Model: gpt-4o-mini-tts (2025-12-15)\nReplacement: Azure Text t
+ o speech\, Azure Speech DragonHD\, Azure Speech DragonHDOmni\, MAI-Voice-2
+ .1\, MAI-Voice-2.1-Flash\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-4o-mini-tts (2025-12-15) shutdown in 7 days
@@ -3625,7 +3633,9 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-4o-transcribe (202
  5-03-20)
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-DESCRIPTION:Model: gpt-4o-transcribe (2025-03-20)\nStatus: active
+DESCRIPTION:Model: gpt-4o-transcribe (2025-03-20)\nReplacement: gpt-transc
+ ribe\, gpt-live-transcribe\, Azure LLM Speech\, MAI-Transcribe-2.5\nStatus
+ : active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-4o-transcribe (2025-03-20) shutdown in 7 days
@@ -3642,7 +3652,9 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-4o-transcribe-diar
  ize (2025-10-15)
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-DESCRIPTION:Model: gpt-4o-transcribe-diarize (2025-10-15)\nStatus: active
+DESCRIPTION:Model: gpt-4o-transcribe-diarize (2025-10-15)\nReplacement: Az
+ ure Transcribe\, Azure LLM Speech\, MAI-Transcribe-2.5 (with diarization e
+ nabled)\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-4o-transcribe-diarize (2025-10-15) shutdown in 7 days
@@ -4076,7 +4088,8 @@ BEGIN:VEVENT
 SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-audio (2025-08-28)
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-DESCRIPTION:Model: gpt-audio (2025-08-28)\nStatus: active
+DESCRIPTION:Model: gpt-audio (2025-08-28)\nReplacement: gpt-audio-1.5\nSta
+ tus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-audio (2025-08-28) shutdown in 7 days
@@ -4110,7 +4123,8 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-audio-mini (2025-1
  0-06)
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
-DESCRIPTION:Model: gpt-audio-mini (2025-10-06)\nStatus: active
+DESCRIPTION:Model: gpt-audio-mini (2025-10-06)\nReplacement: gpt-audio-1.5
+ \nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-audio-mini (2025-10-06) shutdown in 7 days
@@ -4127,7 +4141,8 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-audio-mini (2025-1
  2-15)
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-DESCRIPTION:Model: gpt-audio-mini (2025-12-15)\nStatus: active
+DESCRIPTION:Model: gpt-audio-mini (2025-12-15)\nReplacement: gpt-audio-1.5
+ \nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-audio-mini (2025-12-15) shutdown in 7 days
@@ -4331,7 +4346,8 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-live-1 (2026-09-10
  )
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
-DESCRIPTION:Model: gpt-live-1 (2026-09-10)\nStatus: active
+DESCRIPTION:Model: gpt-live-1 (2026-09-10)\nReplacement: gpt-live-1.1\nSta
+ tus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-live-1 (2026-09-10) shutdown in 7 days
@@ -4365,7 +4381,8 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-realtime (2025-08-
  28)
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-DESCRIPTION:Model: gpt-realtime (2025-08-28)\nStatus: active
+DESCRIPTION:Model: gpt-realtime (2025-08-28)\nReplacement: gpt-realtime-2.
+ 1\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-realtime (2025-08-28) shutdown in 7 days
@@ -4382,7 +4399,8 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-realtime-1.5 (2026
  -02-23)
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
-DESCRIPTION:Model: gpt-realtime-1.5 (2026-02-23)\nStatus: active
+DESCRIPTION:Model: gpt-realtime-1.5 (2026-02-23)\nReplacement: gpt-realtim
+ e-2.1\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-realtime-1.5 (2026-02-23) shutdown in 7 days
@@ -4451,7 +4469,8 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-realtime-mini (202
  5-10-06)
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
-DESCRIPTION:Model: gpt-realtime-mini (2025-10-06)\nStatus: active
+DESCRIPTION:Model: gpt-realtime-mini (2025-10-06)\nReplacement: gpt-realti
+ me-2.1-mini\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-realtime-mini (2025-10-06) shutdown in 7 days
@@ -4468,7 +4487,8 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-realtime-mini (202
  5-12-15)
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-DESCRIPTION:Model: gpt-realtime-mini (2025-12-15)\nStatus: active
+DESCRIPTION:Model: gpt-realtime-mini (2025-12-15)\nReplacement: gpt-realti
+ me-2.1-mini\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-realtime-mini (2025-12-15) shutdown in 7 days
@@ -4721,9 +4741,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: tts (001)
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DESCRIPTION:Model: tts (001)\nStatus: active
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DESCRIPTION:Model: tts (001)\nReplacement: Azure Text to speech\, Azure Sp
+ eech DragonHD\, Azure Speech DragonHDOmni\, MAI-Voice-2.1\, MAI-Voice-2.1-
+ Flash\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:tts (001) shutdown in 7 days
@@ -4737,9 +4759,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: tts-hd (001)
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DESCRIPTION:Model: tts-hd (001)\nStatus: active
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DESCRIPTION:Model: tts-hd (001)\nReplacement: Azure Text to speech\, Azure
+  Speech DragonHD\, Azure Speech DragonHDOmni\, MAI-Voice-2.1\, MAI-Voice-2
+ .1-Flash\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:tts-hd (001) shutdown in 7 days
@@ -4753,9 +4777,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: whisper (001)
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DESCRIPTION:Model: whisper (001)\nStatus: active
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+DESCRIPTION:Model: whisper (001)\nReplacement: Transcription: gpt-transcri
+ be\, gpt-live-transcribe\, Azure Transcribe\, Azure LLM Speech\, MAI-Trans
+ cribe-2.5 Translation: gpt-realtime-translate or Azure LLM Speech\nStatus:
+  active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:whisper (001) shutdown in 7 days

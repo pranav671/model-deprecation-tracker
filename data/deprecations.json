@@ -298,7 +298,7 @@
   },
   {
     "provider": "OpenAI",
-    "model_name": "Self-serve fine-tuning job creation",
+    "model_name": "Self-serve fine-tuning API and dashboard",
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-15",

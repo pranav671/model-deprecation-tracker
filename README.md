@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-10*
+*Last updated: 2026-12-11*
 
 ### Anthropic
 
@@ -185,13 +185,13 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-image-1-mini |  | deprecated | TBD | 🔴 2026-12-01 | Jun 2, 2026 |
 | gpt-image-1.5, gpt-image-1.5-2025-12-16 |  | deprecated | TBD | 🔴 2026-12-01 | Jun 2, 2026 |
 | chatgpt-image-latest |  | deprecated | TBD | 🔴 2026-12-01 | Jun 2, 2026 |
-| gpt-5, gpt-5-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | Jun 11, 2026 |
-| gpt-5-mini, gpt-5-mini-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | Jun 11, 2026 |
-| gpt-5-nano, gpt-5-nano-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | Jun 11, 2026 |
-| gpt-5-pro, gpt-5-pro-2025-10-06 |  | deprecated | TBD | 🟡 2026-12-11 | Jun 11, 2026 |
-| o3, o3-2025-04-16 |  | deprecated | TBD | 🟡 2026-12-11 | Jun 11, 2026 |
-| o3-pro, o3-pro-2025-06-10 |  | deprecated | TBD | 🟡 2026-12-11 | Jun 11, 2026 |
-| Self-serve fine-tuning job creation |  | deprecated | TBD | 🟡 2026-12-15 | May 7, 2026 |
+| gpt-5, gpt-5-2025-08-07 |  | deprecated | TBD | 🔴 2026-12-11 | Jun 11, 2026 |
+| gpt-5-mini, gpt-5-mini-2025-08-07 |  | deprecated | TBD | 🔴 2026-12-11 | Jun 11, 2026 |
+| gpt-5-nano, gpt-5-nano-2025-08-07 |  | deprecated | TBD | 🔴 2026-12-11 | Jun 11, 2026 |
+| gpt-5-pro, gpt-5-pro-2025-10-06 |  | deprecated | TBD | 🔴 2026-12-11 | Jun 11, 2026 |
+| o3, o3-2025-04-16 |  | deprecated | TBD | 🔴 2026-12-11 | Jun 11, 2026 |
+| o3-pro, o3-pro-2025-06-10 |  | deprecated | TBD | 🔴 2026-12-11 | Jun 11, 2026 |
+| Self-serve fine-tuning API and dashboard |  | deprecated | TBD | 🟡 2026-12-15 | May 7, 2026 |
 | tts-1 |  | deprecated | TBD | 🟡 2027-01-06 | Oct 1, 2026 |
 | tts-1-hd |  | deprecated | TBD | 🟡 2027-01-06 | Oct 1, 2026 |
 | gpt-4o-mini-tts, gpt-4o-mini-tts-2025-03-20, gpt-4o-mini-tts-2025-12-15 |  | deprecated | TBD | 🟡 2027-01-06 | Oct 1, 2026 |

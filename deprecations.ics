@@ -575,19 +575,20 @@ TRIGGER:-P30D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[OpenAI] Model deprecation: Self-serve fine-tuning job creation
+SUMMARY:[OpenAI] Model deprecation: Self-serve fine-tuning API and dashboa
+ rd
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DESCRIPTION:Model: Self-serve fine-tuning job creation\nReplacement: May 7
- \, 2026\nStatus: deprecated
+DESCRIPTION:Model: Self-serve fine-tuning API and dashboard\nReplacement: 
+ May 7\, 2026\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Self-serve fine-tuning job creation shutdown in 7 days
+DESCRIPTION:Self-serve fine-tuning API and dashboard shutdown in 7 days
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Self-serve fine-tuning job creation shutdown in 30 days
+DESCRIPTION:Self-serve fine-tuning API and dashboard shutdown in 30 days
 TRIGGER:-P30D
 END:VALARM
 END:VEVENT

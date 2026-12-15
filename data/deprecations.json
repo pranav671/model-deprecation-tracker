@@ -1,60 +1,6 @@
 [
   {
     "provider": "OpenAI",
-    "model_name": "gpt-5, gpt-5-2025-08-07",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "gpt-5-mini, gpt-5-mini-2025-08-07",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "gpt-5-nano, gpt-5-nano-2025-08-07",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "gpt-5-pro, gpt-5-pro-2025-10-06",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "o3, o3-2025-04-16",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "o3-pro, o3-pro-2025-06-10",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
     "model_name": "tts-1",
     "model_id": "",
     "deprecated_date": "",
@@ -321,6 +267,60 @@
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
     "replacement": "Aug 26, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "gpt-5, gpt-5-2025-08-07",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-11",
+    "replacement": "Jun 11, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "gpt-5-mini, gpt-5-mini-2025-08-07",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-11",
+    "replacement": "Jun 11, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "gpt-5-nano, gpt-5-nano-2025-08-07",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-11",
+    "replacement": "Jun 11, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "gpt-5-pro, gpt-5-pro-2025-10-06",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-11",
+    "replacement": "Jun 11, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "o3, o3-2025-04-16",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-11",
+    "replacement": "Jun 11, 2026",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "o3-pro, o3-pro-2025-06-10",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-11",
+    "replacement": "Jun 11, 2026",
     "status": "deprecated"
   },
   {

@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-14*
+*Last updated: 2026-12-15*
 
 ### Anthropic
 
@@ -84,7 +84,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | o4-mini (2025-04-16) |  | retired | TBD | 🔴 2026-11-19 | gpt-5.6-terra |
 | gpt-chat-latest (2026-05-28) |  | retired | TBD | 🔴 2026-12-08 |  |
 | gpt-chat-latest (2026-08-06) |  | active | TBD | 🟡 2027-01-12 |  |
-| gpt-4o (2024-05-13) |  | deprecated | TBD | 2027-01-14 | gpt-5.1 (2025-11-13) |
+| gpt-4o (2024-05-13) |  | deprecated | TBD | 🟡 2027-01-14 | gpt-5.1 (2025-11-13) |
 | gpt-4o-mini-transcribe (2025-03-20) |  | active | TBD | 2027-01-20 | gpt-live-transcribe, gpt-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 |
 | gpt-4o-mini-tts (2025-03-20) |  | active | TBD | 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
 | gpt-realtime-2 (2026-05-06) |  | active | TBD | 2027-01-20 | gpt-realtime-2.1 |
@@ -191,15 +191,15 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-5-pro, gpt-5-pro-2025-10-06 |  | deprecated | TBD | 🔴 2026-12-11 | Jun 11, 2026 |
 | o3, o3-2025-04-16 |  | deprecated | TBD | 🔴 2026-12-11 | Jun 11, 2026 |
 | o3-pro, o3-pro-2025-06-10 |  | deprecated | TBD | 🔴 2026-12-11 | Jun 11, 2026 |
-| Self-serve fine-tuning API and dashboard |  | deprecated | TBD | 🟡 2026-12-15 | May 7, 2026 |
+| Self-serve fine-tuning API and dashboard |  | deprecated | TBD | 🔴 2026-12-15 | May 7, 2026 |
 | tts-1 |  | deprecated | TBD | 🟡 2027-01-06 | Oct 1, 2026 |
 | tts-1-hd |  | deprecated | TBD | 🟡 2027-01-06 | Oct 1, 2026 |
 | gpt-4o-mini-tts, gpt-4o-mini-tts-2025-03-20, gpt-4o-mini-tts-2025-12-15 |  | deprecated | TBD | 🟡 2027-01-06 | Oct 1, 2026 |
 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority |  | deprecated | TBD | 🟡 2027-01-11 | Nov 18, 2026 |
-| gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 |  | deprecated | TBD | 2027-01-14 | Oct 14, 2026 |
-| gpt-4o-mini, gpt-4o-mini-2024-07-18 |  | deprecated | TBD | 2027-01-14 | Oct 14, 2026 |
-| gpt-4.1, gpt-4.1-2025-04-14 |  | deprecated | TBD | 2027-01-14 | Oct 14, 2026 |
-| gpt-4.1-mini, gpt-4.1-mini-2025-04-14 |  | deprecated | TBD | 2027-01-14 | Oct 14, 2026 |
+| gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 |  | deprecated | TBD | 🟡 2027-01-14 | Oct 14, 2026 |
+| gpt-4o-mini, gpt-4o-mini-2024-07-18 |  | deprecated | TBD | 🟡 2027-01-14 | Oct 14, 2026 |
+| gpt-4.1, gpt-4.1-2025-04-14 |  | deprecated | TBD | 🟡 2027-01-14 | Oct 14, 2026 |
+| gpt-4.1-mini, gpt-4.1-mini-2025-04-14 |  | deprecated | TBD | 🟡 2027-01-14 | Oct 14, 2026 |
 | gpt-realtime, gpt-realtime-2025-08-28 |  | deprecated | TBD | 2027-01-20 | Jul 20, 2026 |
 | gpt-audio, gpt-audio-2025-08-28 |  | deprecated | TBD | 2027-01-20 | Jul 20, 2026 |
 | gpt-4o-audio |  | deprecated | TBD | 2027-01-20 | Jul 20, 2026 |

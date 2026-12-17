@@ -473,24 +473,6 @@ TRIGGER:-P30D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[OpenAI] Model deprecation: Self-serve fine-tuning API and dashboa
- rd
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DESCRIPTION:Model: Self-serve fine-tuning API and dashboard\nReplacement: 
- May 7\, 2026\nStatus: deprecated
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Self-serve fine-tuning API and dashboard shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Self-serve fine-tuning API and dashboard shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[OpenAI] Model deprecation: GPT-5.2\, GPT-5.4\, and GPT-5.4 mini w
  ith EU data residency and service_tier: fast or priority
 DTSTART;VALUE=DATE:20270111
@@ -525,6 +507,24 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:/v1/audio/translations shutdown in 30 days
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[OpenAI] Model deprecation: Self-serve fine-tuning API and dashboa
+ rd
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DESCRIPTION:Model: Self-serve fine-tuning API and dashboard\nReplacement: 
+ May 7\, 2026\nStatus: deprecated
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Self-serve fine-tuning API and dashboard shutdown in 7 days
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Self-serve fine-tuning API and dashboard shutdown in 30 days
 TRIGGER:-P30D
 END:VALARM
 END:VEVENT
@@ -4339,24 +4339,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-image-2.5-sunburst (2026-09-09) shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-live-1 (2026-09-10
- )
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
-DESCRIPTION:Model: gpt-live-1 (2026-09-10)\nReplacement: gpt-live-1.1\nSta
- tus: active
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:gpt-live-1 (2026-09-10) shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:gpt-live-1 (2026-09-10) shutdown in 30 days
 TRIGGER:-P30D
 END:VALARM
 END:VEVENT

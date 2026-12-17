@@ -121,11 +121,8 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-5-mini (2025-08-07) |  | active | TBD | 2027-07-13 |  |
 | gpt-5.1 (2025-11-13) |  | active | TBD | 2027-07-13 |  |
 | gpt-5.2-codex (2026-01-14) |  | active | TBD | 2027-07-13 |  |
-| gpt-realtime-2.1 (2026-07-07) |  | active | TBD | 2027-07-31 |  |
-| gpt-realtime-2.1-mini (2026-07-07) |  | active | TBD | 2027-07-31 |  |
 | gpt-5.3-codex (2026-02-24) |  | active | TBD | 2027-08-24 |  |
 | gpt-audio-1.5 (2026-02-23) |  | active | TBD | 2027-08-24 |  |
-| gpt-realtime-1.5 (2026-02-23) |  | active | TBD | 2027-08-24 | gpt-realtime-2.1 |
 | gpt-5.4 (2026-03-05) |  | active | TBD | 2027-09-02 |  |
 | gpt-5.4-pro (2026-03-05) |  | active | TBD | 2027-09-07 |  |
 | gpt-image-2.5-flare (2026-09-09) |  | active | TBD | 2027-09-09 |  |

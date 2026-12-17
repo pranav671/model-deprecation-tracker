@@ -2242,38 +2242,11 @@
   },
   {
     "provider": "Azure Foundry (OpenAI)",
-    "model_name": "gpt-realtime-1.5 (2026-02-23)",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2027-08-24",
-    "replacement": "gpt-realtime-2.1",
-    "status": "active"
-  },
-  {
-    "provider": "Azure Foundry (OpenAI)",
     "model_name": "gpt-realtime-2 (2026-05-06)",
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
     "replacement": "gpt-realtime-2.1",
-    "status": "active"
-  },
-  {
-    "provider": "Azure Foundry (OpenAI)",
-    "model_name": "gpt-realtime-2.1 (2026-07-07)",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2027-07-31",
-    "replacement": "",
-    "status": "active"
-  },
-  {
-    "provider": "Azure Foundry (OpenAI)",
-    "model_name": "gpt-realtime-2.1-mini (2026-07-07)",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2027-07-31",
-    "replacement": "",
     "status": "active"
   },
   {

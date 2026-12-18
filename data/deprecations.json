@@ -2182,7 +2182,7 @@
     "model_name": "gpt-image-1-mini (2025-10-06)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2027-04-07",
+    "shutdown_date": "2027-03-01",
     "replacement": "",
     "status": "active"
   },
@@ -2191,7 +2191,7 @@
     "model_name": "gpt-image-1.5 (2025-12-16)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2027-06-16",
+    "shutdown_date": "2027-03-01",
     "replacement": "",
     "status": "active"
   },
@@ -2200,7 +2200,7 @@
     "model_name": "gpt-image-2 (2026-04-21)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2027-10-21",
+    "shutdown_date": "2027-03-01",
     "replacement": "",
     "status": "active"
   },

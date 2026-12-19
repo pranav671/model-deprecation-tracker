@@ -1760,7 +1760,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-14",
-    "replacement": "",
+    "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22)Regional: gpt-5-mini (2025-08-07)",
     "status": "deprecated"
   },
   {
@@ -1787,7 +1787,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-14",
-    "replacement": "gpt-5.1",
+    "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22)Regional: gpt-5.1 (2025-11-13)",
     "status": "deprecated"
   },
   {
@@ -1796,7 +1796,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-14",
-    "replacement": "gpt-5.1",
+    "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22)Regional: gpt-5.1 (2025-11-13)",
     "status": "deprecated"
   },
   {
@@ -1805,7 +1805,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-14",
-    "replacement": "",
+    "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22)Regional: gpt-5-mini (2025-08-07)",
     "status": "deprecated"
   },
   {
@@ -2183,7 +2183,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-03-01",
-    "replacement": "",
+    "replacement": "gpt-image-2.6-flare",
     "status": "active"
   },
   {
@@ -2192,7 +2192,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-03-01",
-    "replacement": "",
+    "replacement": "gpt-image-2.6-flare",
     "status": "active"
   },
   {
@@ -2201,7 +2201,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-03-01",
-    "replacement": "",
+    "replacement": "gpt-image-2.6-flare or gpt-image-2.6-sunburst",
     "status": "active"
   },
   {
@@ -2219,6 +2219,24 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-09-09",
+    "replacement": "",
+    "status": "active"
+  },
+  {
+    "provider": "Azure Foundry (OpenAI)",
+    "model_name": "gpt-image-2.6-flare (2026-11-04)",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2027-11-04",
+    "replacement": "",
+    "status": "active"
+  },
+  {
+    "provider": "Azure Foundry (OpenAI)",
+    "model_name": "gpt-image-2.6-sunburst (2026-11-04)",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2027-11-04",
     "replacement": "",
     "status": "active"
   },

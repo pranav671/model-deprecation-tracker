@@ -2479,7 +2479,7 @@
     "model_name": "claude-sonnet-4-6 (1)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2027-02-10",
+    "shutdown_date": "",
     "replacement": "",
     "status": "active"
   },
@@ -2497,7 +2497,7 @@
     "model_name": "claude-opus-5-5-fast (2)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2027-01-15",
+    "shutdown_date": "",
     "replacement": "",
     "status": "active"
   },
@@ -2551,7 +2551,7 @@
     "model_name": "claude-opus-4-6 (1)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2027-02-02",
+    "shutdown_date": "",
     "replacement": "",
     "status": "active"
   },
@@ -2569,8 +2569,8 @@
     "model_name": "claude-haiku-4-5 (1)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2027-02-22",
-    "replacement": "claude-haiku-5-5",
+    "shutdown_date": "",
+    "replacement": "",
     "status": "active"
   },
   {
@@ -2578,8 +2578,8 @@
     "model_name": "claude-haiku-4-5 (2)",
     "model_id": "",
     "deprecated_date": "",
-    "shutdown_date": "2027-02-22",
-    "replacement": "claude-haiku-5-5",
+    "shutdown_date": "",
+    "replacement": "",
     "status": "active"
   },
   {

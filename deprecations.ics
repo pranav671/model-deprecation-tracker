@@ -4831,23 +4831,6 @@ TRIGGER:-P30D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Azure Foundry (Anthropic)] Model deprecation: claude-sonnet-4-6 (
- 1)
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-DESCRIPTION:Model: claude-sonnet-4-6 (1)\nStatus: active
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-sonnet-4-6 (1) shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-sonnet-4-6 (1) shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Azure Foundry (Anthropic)] Model deprecation: claude-sonnet-4-5 (
  1)
 DTSTART;VALUE=DATE:20261130
@@ -4862,23 +4845,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:claude-sonnet-4-5 (1) shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Azure Foundry (Anthropic)] Model deprecation: claude-opus-5-5-fas
- t (2)
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-DESCRIPTION:Model: claude-opus-5-5-fast (2)\nStatus: active
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-opus-5-5-fast (2) shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-opus-5-5-fast (2) shutdown in 30 days
 TRIGGER:-P30D
 END:VALARM
 END:VEVENT
@@ -4963,22 +4929,6 @@ TRIGGER:-P30D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Azure Foundry (Anthropic)] Model deprecation: claude-opus-4-6 (1)
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-DESCRIPTION:Model: claude-opus-4-6 (1)\nStatus: active
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-opus-4-6 (1) shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-opus-4-6 (1) shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Azure Foundry (Anthropic)] Model deprecation: claude-opus-4-5 (1)
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
@@ -4992,42 +4942,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:claude-opus-4-5 (1) shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Azure Foundry (Anthropic)] Model deprecation: claude-haiku-4-5 (1
- )
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
-DESCRIPTION:Model: claude-haiku-4-5 (1)\nReplacement: claude-haiku-5-5\nSt
- atus: active
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-haiku-4-5 (1) shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-haiku-4-5 (1) shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Azure Foundry (Anthropic)] Model deprecation: claude-haiku-4-5 (2
- )
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
-DESCRIPTION:Model: claude-haiku-4-5 (2)\nReplacement: claude-haiku-5-5\nSt
- atus: active
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-haiku-4-5 (2) shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:claude-haiku-4-5 (2) shutdown in 30 days
 TRIGGER:-P30D
 END:VALARM
 END:VEVENT

@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-23*
 
 ### Anthropic
 
@@ -27,7 +27,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 |-------|----------|--------|------------|----------|-------------|
 | claude-haiku-4-5-20251001 |  | active | TBD | 🔴 2026-10-15 |  |
 | claude-sonnet-4-5-20250929 |  | retired | 2026-09-30 | 🔴 2026-11-30 | claude-sonnet-5-6 |
-| claude-opus-4-5-20251101 |  | deprecated | 2026-11-23 | 2027-01-22 | claude-opus-5-6 or claude-opus-5-5 |
+| claude-opus-4-5-20251101 |  | deprecated | 2026-11-23 | 🟡 2027-01-22 | claude-opus-5-6 or claude-opus-5-5 |
 | claude-opus-4-6 |  | active | TBD | 2027-02-05 |  |
 | claude-sonnet-4-6 |  | active | TBD | 2027-02-17 |  |
 | claude-opus-4-7 |  | active | TBD | 2027-04-16 |  |

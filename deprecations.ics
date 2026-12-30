@@ -3671,8 +3671,8 @@ SUMMARY:[Azure Foundry (OpenAI)] Model deprecation: gpt-4o-transcribe (202
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 DESCRIPTION:Model: gpt-4o-transcribe (2025-03-20)\nReplacement: gpt-transc
- ribe\, gpt-live-transcribe\, Azure LLM Speech\, MAI-Transcribe-2.5\nStatus
- : active
+ ribe\, gpt-live-transcribe\, Azure Transcribe\, Azure LLM Speech\, MAI-Tra
+ nscribe-2.5\nStatus: active
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-4o-transcribe (2025-03-20) shutdown in 7 days

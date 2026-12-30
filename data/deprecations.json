@@ -1868,7 +1868,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
-    "replacement": "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech, MAI-Transcribe-2.5",
+    "replacement": "gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5",
     "status": "active"
   },
   {

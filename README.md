@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-29*
+*Last updated: 2026-12-30*
 
 ### Anthropic
 
@@ -90,7 +90,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-chat-latest (2026-10-07) |  | active | TBD | 2027-02-02 |  |
 | gpt-5 (2025-08-07) |  | active | TBD | 2027-02-09 |  |
 | gpt-5-nano (2025-08-07) |  | active | TBD | 2027-02-09 |  |
-| gpt-4o-transcribe (2025-03-20) |  | active | TBD | 2027-02-26 | gpt-transcribe, gpt-live-transcribe, Azure LLM Speech, MAI-Transcribe-2.5 |
+| gpt-4o-transcribe (2025-03-20) |  | active | TBD | 2027-02-26 | gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 |
 | whisper (001) |  | active | TBD | 2027-02-26 | Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 Translation: gpt-realtime-translate or Azure LLM Speech |
 | gpt-image-1-mini (2025-10-06) |  | active | TBD | 2027-03-01 | gpt-image-2.6-flare |
 | gpt-image-1.5 (2025-12-16) |  | active | TBD | 2027-03-01 | gpt-image-2.6-flare |

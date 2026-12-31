@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-30*
+*Last updated: 2026-12-31*
 
 ### Anthropic
 
@@ -151,7 +151,6 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 | Model | Model ID | Status | Deprecated | Shutdown | Replacement |
 |-------|----------|--------|------------|----------|-------------|
-| gpt-5.4-cyber |  | deprecated | TBD | 🔴 2026-10-01 | Sep 11, 2026 |
 | gpt-3.5-turbo-0125, gpt-3.5-turbo, gpt-3.5-turbo-completions |  | deprecated | TBD | 🔴 2026-10-23 | Apr 22, 2026 |
 | gpt-4-0613, gpt-4, gpt-4-0613-completions, gpt-4-completions |  | deprecated | TBD | 🔴 2026-10-23 | Apr 22, 2026 |
 | gpt-4-1106-preview |  | deprecated | TBD | 🔴 2026-10-23 | Apr 22, 2026 |

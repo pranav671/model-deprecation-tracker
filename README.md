@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*
 
 ### Anthropic
 
@@ -210,7 +210,16 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 | Model | Model ID | Status | Deprecated | Shutdown | Replacement |
 |-------|----------|--------|------------|----------|-------------|
-| Claude Sonnet 4.5 on Google Cloud | Claude Sonnet 4.5 on Google Cloud | retired | 2026-09-29 | 🔴 2026-12-08 |  |
+| Anthropic's Claude Opus 4.5 on Google Cloud | Anthropic's Claude Opus 4.5 on Google Cloud | deprecated | 2027-11-23 | 🟡 2027-01-22 |  |
+| Claude 3.5 Sonnet v2 on Google Cloud | Claude 3.5 Sonnet v2 on Google Cloud | deprecated | 2027-08-20 | 2027-02-19 |  |
+| Claude 3.5 Sonnet on Google Cloud | Claude 3.5 Sonnet on Google Cloud | deprecated | 2027-08-20 | 2027-02-19 |  |
+| Jamba 1.5 Large | Jamba 1.5 Large | deprecated | 2027-08-27 | 2027-02-27 |  |
+| Jamba 1.5 Mini | Jamba 1.5 Mini | deprecated | 2027-08-27 | 2027-02-27 |  |
+| Claude 3.7 Sonnet on Google Cloud | Claude 3.7 Sonnet on Google Cloud | deprecated | 2027-11-11 | 2027-05-11 |  |
+| Claude 3.5 Haiku on Google Cloud | Claude 3.5 Haiku on Google Cloud | deprecated | 2027-01-05 | 2027-07-05 |  |
+| Claude 3 Opus on Google Cloud | Claude 3 Opus on Google Cloud | deprecated | 2027-06-30 | 2027-08-01 |  |
+| Anthropic's Claude 3 Haiku on Google Cloud | Anthropic's Claude 3 Haiku on Google Cloud | deprecated | 2027-02-23 | 2027-08-23 |  |
+| Claude Sonnet 4.5 on Google Cloud | Claude Sonnet 4.5 on Google Cloud | deprecated | 2027-09-29 | 2027-12-08 |  |
 
 <!-- DEPRECATION_TABLE_END -->
 

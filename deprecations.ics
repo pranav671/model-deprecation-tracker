@@ -3279,10 +3279,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Anthropic's Claude Opus 4.5 on Goog
  le Cloud
-DTSTART;VALUE=DATE:20260122
-DTEND;VALUE=DATE:20260123
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 DESCRIPTION:Model: Anthropic's Claude Opus 4.5 on Google Cloud\nModel ID: 
- Anthropic's Claude Opus 4.5 on Google Cloud\nStatus: retired
+ Anthropic's Claude Opus 4.5 on Google Cloud\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Anthropic's Claude Opus 4.5 on Google Cloud shutdown in 7 days
@@ -3297,10 +3297,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Claude Sonnet 4.5 on Google Cloud
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 DESCRIPTION:Model: Claude Sonnet 4.5 on Google Cloud\nModel ID: Claude Son
- net 4.5 on Google Cloud\nStatus: retired
+ net 4.5 on Google Cloud\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Claude Sonnet 4.5 on Google Cloud shutdown in 7 days
@@ -3315,10 +3315,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Anthropic's Claude 3 Haiku on Googl
  e Cloud
-DTSTART;VALUE=DATE:20260823
-DTEND;VALUE=DATE:20260824
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
 DESCRIPTION:Model: Anthropic's Claude 3 Haiku on Google Cloud\nModel ID: A
- nthropic's Claude 3 Haiku on Google Cloud\nStatus: retired
+ nthropic's Claude 3 Haiku on Google Cloud\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Anthropic's Claude 3 Haiku on Google Cloud shutdown in 7 days
@@ -3332,10 +3332,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Claude 3.5 Haiku on Google Cloud
-DTSTART;VALUE=DATE:20260705
-DTEND;VALUE=DATE:20260706
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
 DESCRIPTION:Model: Claude 3.5 Haiku on Google Cloud\nModel ID: Claude 3.5 
- Haiku on Google Cloud\nStatus: retired
+ Haiku on Google Cloud\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Claude 3.5 Haiku on Google Cloud shutdown in 7 days
@@ -3349,10 +3349,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Claude 3.7 Sonnet on Google Cloud
-DTSTART;VALUE=DATE:20260511
-DTEND;VALUE=DATE:20260512
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
 DESCRIPTION:Model: Claude 3.7 Sonnet on Google Cloud\nModel ID: Claude 3.7
-  Sonnet on Google Cloud\nStatus: retired
+  Sonnet on Google Cloud\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Claude 3.7 Sonnet on Google Cloud shutdown in 7 days
@@ -3367,10 +3367,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Claude 3.5 Sonnet v2 on Google Clou
  d
-DTSTART;VALUE=DATE:20260219
-DTEND;VALUE=DATE:20260220
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
 DESCRIPTION:Model: Claude 3.5 Sonnet v2 on Google Cloud\nModel ID: Claude 
- 3.5 Sonnet v2 on Google Cloud\nStatus: retired
+ 3.5 Sonnet v2 on Google Cloud\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Claude 3.5 Sonnet v2 on Google Cloud shutdown in 7 days
@@ -3384,10 +3384,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Claude 3.5 Sonnet on Google Cloud
-DTSTART;VALUE=DATE:20260219
-DTEND;VALUE=DATE:20260220
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
 DESCRIPTION:Model: Claude 3.5 Sonnet on Google Cloud\nModel ID: Claude 3.5
-  Sonnet on Google Cloud\nStatus: retired
+  Sonnet on Google Cloud\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Claude 3.5 Sonnet on Google Cloud shutdown in 7 days
@@ -3401,10 +3401,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Jamba 1.5 Large
-DTSTART;VALUE=DATE:20260227
-DTEND;VALUE=DATE:20260228
-DESCRIPTION:Model: Jamba 1.5 Large\nModel ID: Jamba 1.5 Large\nStatus: ret
- ired
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DESCRIPTION:Model: Jamba 1.5 Large\nModel ID: Jamba 1.5 Large\nStatus: dep
+ recated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Jamba 1.5 Large shutdown in 7 days
@@ -3418,10 +3418,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Jamba 1.5 Mini
-DTSTART;VALUE=DATE:20260227
-DTEND;VALUE=DATE:20260228
-DESCRIPTION:Model: Jamba 1.5 Mini\nModel ID: Jamba 1.5 Mini\nStatus: retir
- ed
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DESCRIPTION:Model: Jamba 1.5 Mini\nModel ID: Jamba 1.5 Mini\nStatus: depre
+ cated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Jamba 1.5 Mini shutdown in 7 days
@@ -3435,10 +3435,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Vertex AI] Model deprecation: Claude 3 Opus on Google Cloud
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260802
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
 DESCRIPTION:Model: Claude 3 Opus on Google Cloud\nModel ID: Claude 3 Opus 
- on Google Cloud\nStatus: retired
+ on Google Cloud\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Claude 3 Opus on Google Cloud shutdown in 7 days

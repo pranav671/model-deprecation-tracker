@@ -1668,91 +1668,91 @@
     "provider": "Vertex AI",
     "model_name": "Anthropic's Claude Opus 4.5 on Google Cloud",
     "model_id": "Anthropic's Claude Opus 4.5 on Google Cloud",
-    "deprecated_date": "2026-11-23",
-    "shutdown_date": "2026-01-22",
+    "deprecated_date": "2027-11-23",
+    "shutdown_date": "2027-01-22",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Vertex AI",
     "model_name": "Claude Sonnet 4.5 on Google Cloud",
     "model_id": "Claude Sonnet 4.5 on Google Cloud",
-    "deprecated_date": "2026-09-29",
-    "shutdown_date": "2026-12-08",
+    "deprecated_date": "2027-09-29",
+    "shutdown_date": "2027-12-08",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Vertex AI",
     "model_name": "Anthropic's Claude 3 Haiku on Google Cloud",
     "model_id": "Anthropic's Claude 3 Haiku on Google Cloud",
-    "deprecated_date": "2026-02-23",
-    "shutdown_date": "2026-08-23",
+    "deprecated_date": "2027-02-23",
+    "shutdown_date": "2027-08-23",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Vertex AI",
     "model_name": "Claude 3.5 Haiku on Google Cloud",
     "model_id": "Claude 3.5 Haiku on Google Cloud",
-    "deprecated_date": "2026-01-05",
-    "shutdown_date": "2026-07-05",
+    "deprecated_date": "2027-01-05",
+    "shutdown_date": "2027-07-05",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Vertex AI",
     "model_name": "Claude 3.7 Sonnet on Google Cloud",
     "model_id": "Claude 3.7 Sonnet on Google Cloud",
-    "deprecated_date": "2026-11-11",
-    "shutdown_date": "2026-05-11",
+    "deprecated_date": "2027-11-11",
+    "shutdown_date": "2027-05-11",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Vertex AI",
     "model_name": "Claude 3.5 Sonnet v2 on Google Cloud",
     "model_id": "Claude 3.5 Sonnet v2 on Google Cloud",
-    "deprecated_date": "2026-08-20",
-    "shutdown_date": "2026-02-19",
+    "deprecated_date": "2027-08-20",
+    "shutdown_date": "2027-02-19",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Vertex AI",
     "model_name": "Claude 3.5 Sonnet on Google Cloud",
     "model_id": "Claude 3.5 Sonnet on Google Cloud",
-    "deprecated_date": "2026-08-20",
-    "shutdown_date": "2026-02-19",
+    "deprecated_date": "2027-08-20",
+    "shutdown_date": "2027-02-19",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Vertex AI",
     "model_name": "Jamba 1.5 Large",
     "model_id": "Jamba 1.5 Large",
-    "deprecated_date": "2026-08-27",
-    "shutdown_date": "2026-02-27",
+    "deprecated_date": "2027-08-27",
+    "shutdown_date": "2027-02-27",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Vertex AI",
     "model_name": "Jamba 1.5 Mini",
     "model_id": "Jamba 1.5 Mini",
-    "deprecated_date": "2026-08-27",
-    "shutdown_date": "2026-02-27",
+    "deprecated_date": "2027-08-27",
+    "shutdown_date": "2027-02-27",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Vertex AI",
     "model_name": "Claude 3 Opus on Google Cloud",
     "model_id": "Claude 3 Opus on Google Cloud",
-    "deprecated_date": "2026-06-30",
-    "shutdown_date": "2026-08-01",
+    "deprecated_date": "2027-06-30",
+    "shutdown_date": "2027-08-01",
     "replacement": "",
-    "status": "retired"
+    "status": "deprecated"
   },
   {
     "provider": "Azure Foundry (OpenAI)",

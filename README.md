@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*
 
 ### Anthropic
 
@@ -193,7 +193,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-4o-mini-realtime |  | deprecated | TBD | 🟡 2027-01-20 | Jul 20, 2026 |
 | gpt-4o-mini-audio |  | deprecated | TBD | 🟡 2027-01-20 | Jul 20, 2026 |
 | gpt-4o-mini-transcribe-2025-03-20 |  | deprecated | TBD | 🟡 2027-01-20 | Jul 20, 2026 |
-| gpt-5.5-cyber-preview |  | deprecated | TBD | 2027-02-01 | Nov 5, 2026 |
+| gpt-5.5-cyber-preview |  | deprecated | TBD | 🟡 2027-02-01 | Nov 5, 2026 |
 | gpt-image-2, gpt-image-2-2026-04-21 |  | deprecated | TBD | 2027-02-10 | Nov 10, 2026 |
 | whisper-1 |  | deprecated | TBD | 2027-02-26 | Aug 26, 2026 |
 | gpt-4o-transcribe |  | deprecated | TBD | 2027-02-26 | Aug 26, 2026 |
